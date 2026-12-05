@@ -4,11 +4,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' data:; connect-src 'none'; form-action https://formsubmit.co; base-uri 'self'; frame-src 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()">
+  <meta name="referrer" content="no-referrer">
   <meta name="description"
     content="John Mar — aspiring penetration tester focused on ethical hacking, Linux, networking, and web security.">
   <title>John Mar | Penetration Tester</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+    crossorigin="anonymous" rel="stylesheet">
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    integrity="sha384-CK2SzKma4jA5H/MXDUU7i1TqZlCFaD4T01vtyDFvPlD97JQyS+IsSh1nI2EFbpyk"
+    crossorigin="anonymous">
   <style>
     :root {
       --accent: #20c
@@ -392,15 +401,18 @@
               <h4 class="text-accent fw-bold mb-4">Send Me a Message</h4>
               <form action="https://formsubmit.co/johnmareofficial@gmail.com" method="POST">
                 <input type="hidden" name="_subject" value="Portfolio contact message">
+                <input type="hidden" name="_captcha" value="true">
+                <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"
+                  style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden">
                 <div class="mb-3"><label for="name" class="form-label">Your Name</label><input type="text" id="name"
                     name="name" class="form-control bg-black text-white border-success" placeholder="Enter your name"
-                    required></div>
+                    autocomplete="name" maxlength="100" required></div>
                 <div class="mb-3"><label for="email" class="form-label">Your Email</label><input type="email" id="email"
                     name="email" class="form-control bg-black text-white border-success" placeholder="Enter your email"
-                    required></div>
+                    autocomplete="email" maxlength="254" required></div>
                 <div class="mb-3"><label for="message" class="form-label">Message</label><textarea id="message"
                     name="message" class="form-control bg-black text-white border-success" rows="5"
-                    placeholder="Write your message..." required></textarea></div>
+                    placeholder="Write your message..." maxlength="5000" required></textarea></div>
                 <button type="submit" class="btn btn-accent btn-lg w-100 fw-bold">Send Message</button>
               </form>
               <p class="small muted mt-3 mb-0">The contact form uses FormSubmit and may require email activation before
@@ -435,7 +447,9 @@
       <p class="text-center muted small mb-0">© 2026 JOHN_MAR. All Rights Reserved.</p>
     </div>
   </footer>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
 </body>
 
 </html>
