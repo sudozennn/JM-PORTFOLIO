@@ -4,452 +4,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy"
-    content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' data:; connect-src 'none'; form-action https://formsubmit.co; base-uri 'self'; frame-src 'none'; object-src 'none'; upgrade-insecure-requests">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()">
-  <meta name="referrer" content="no-referrer">
-  <meta name="description"
-    content="John Mar — aspiring penetration tester focused on ethical hacking, Linux, networking, and web security.">
-  <title>John Mar | Penetration Tester</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-    crossorigin="anonymous" rel="stylesheet">
-  <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
-    integrity="sha384-CK2SzKma4jA5H/MXDUU7i1TqZlCFaD4T01vtyDFvPlD97JQyS+IsSh1nI2EFbpyk"
-    crossorigin="anonymous">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Sorry, this site is under maintenance. Please check back soon.">
+  <title>Under Maintenance</title>
   <style>
     :root {
-      --accent: #20c
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
+      color-scheme: dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       background: #050807;
       color: #f8f9fa;
     }
 
-    .text-accent {
-      color: #20c878 !important;
+    * {
+      box-sizing: border-box;
     }
 
-    .bg-accent {
-      background: #20c878 !important;
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+      background: radial-gradient(ellipse at 50% 40%, #123321 0, #050807 68%);
+      text-align: center;
     }
 
-    .border-accent {
-      border-color: #20c878 !important;
-    }
-
-    .btn-accent {
-      background: #20c878;
-      border-color: #20c878;
-      color: #06110b;
-    }
-
-    .btn-accent:hover {
-      background: #18a864;
-      border-color: #18a864;
-      color: #06110b;
-    }
-
-    .hero {
-      min-height: 88vh;
-      background: radial-gradient(circle at 80% 35%, #123321 0, #050807 45%);
-    }
-
-    .terminal {
-      background: #0b100d;
+    main {
+      width: min(100%, 42rem);
+      padding: clamp(2rem, 8vw, 4rem);
       border: 1px solid #20c878;
+      border-radius: 1rem;
+      background: rgb(11 16 13 / 85%);
+      box-shadow: 0 1.5rem 5rem rgb(0 0 0 / 35%);
     }
 
-    .section-dark {
-      background: #0b100d;
-    }
-
-    .skill-card,
-    .project-card {
-      background: #0b100d;
-      border: 1px solid #1d593b;
-    }
-
-    .skill-card:hover,
-    .project-card:hover {
-      border-color: #20c878;
-      transform: translateY(-3px);
-      transition: .2s ease;
-    }
-
-    .muted {
-      color: #aab5ad;
-    }
-
-    .tag {
-      border: 1px solid #20c878;
+    .status {
+      margin: 0 0 1.5rem;
       color: #20c878;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
     }
 
-    section {
-      scroll-margin-top: 76px;
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 8vw, 3.5rem);
+      line-height: 1.1;
+    }
+
+    p {
+      margin: 1.25rem 0 0;
+      color: #aab5ad;
+      font-size: clamp(1rem, 3vw, 1.2rem);
+      line-height: 1.6;
     }
   </style>
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-success sticky-top">
-    <div class="container">
-      <a class="navbar-brand fw-bold fs-3 text-accent" href="#home">JOHN<span class="text-white">_MAR</span>.</a>
-      <button class="navbar-toggler border-success" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-          <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="#projects">Labs & Projects</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
-          <li class="nav-item ms-lg-2 my-2"><a href="#contact" class="btn btn-outline-success px-4">Let's Connect</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <header id="home" class="hero d-flex align-items-center py-5">
-    <div class="container py-5">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-7">
-          <span class="badge rounded-pill bg-success text-black px-3 py-2 mb-4">ASPIRING PENETRATION TESTER</span>
-          <h1 class="display-2 fw-bold mb-3">Hello, I'm <span class="text-accent">John Mar.</span></h1>
-          <h2 class="h3 text-accent fw-semibold mb-4">Learning to find weaknesses. Building to make systems safer.</h2>
-          <p class="muted fs-5 lh-lg mb-4">I'm a college student developing my skills in cybersecurity, Linux,
-            networking, and ethical hacking. I use hands-on labs and authorized practice environments to understand
-            vulnerabilities and learn how to document them responsibly.</p>
-          <div class="d-flex flex-wrap gap-3">
-            <a href="#projects" class="btn btn-accent btn-lg fw-semibold px-4">Explore My Labs</a>
-            <a href="#contact" class="btn btn-outline-light btn-lg px-4">Contact Me</a>
-          </div>
-          <div class="d-flex flex-wrap gap-4 mt-5">
-            <div><i class="bi bi-terminal text-accent fs-3"></i>
-              <div class="fw-bold mt-1">Linux</div><small class="muted">Command line</small>
-            </div>
-            <div><i class="bi bi-diagram-3 text-accent fs-3"></i>
-              <div class="fw-bold mt-1">Networking</div><small class="muted">Core concepts</small>
-            </div>
-            <div><i class="bi bi-shield-check text-accent fs-3"></i>
-              <div class="fw-bold mt-1">Security</div><small class="muted">Learning ethically</small>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-5">
-          <div class="card terminal shadow-lg">
-            <div class="card-header bg-black border-bottom border-success d-flex align-items-center gap-2">
-              <span class="rounded-circle bg-danger p-1"></span><span class="rounded-circle bg-warning p-1"></span><span
-                class="rounded-circle bg-success p-1"></span>
-              <span class="muted ms-2 small">john-mar@kali:~</span>
-            </div>
-            <div class="card-body p-4 font-monospace">
-              <p class="text-accent mb-2">$ whoami</p>
-              <h3 class="fw-bold">John Mar</h3>
-              <p class="muted">College Student | Aspiring Pentester</p>
-              <hr class="border-success">
-              <p class="text-accent mb-2">$ focus --current</p>
-              <ul class="list-unstyled lh-lg mb-4">
-                <li><i class="bi bi-check2 text-accent me-2"></i>Linux fundamentals</li>
-                <li><i class="bi bi-check2 text-accent me-2"></i>Networking basics</li>
-                <li><i class="bi bi-check2 text-accent me-2"></i>Web security fundamentals</li>
-                <li><i class="bi bi-check2 text-accent me-2"></i>Authorized security labs</li>
-              </ul>
-              <p class="text-accent mb-0">$ status: <span class="text-white">learning_and_building_</span></p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <section id="about" class="section-dark py-5">
-    <div class="container py-5">
-      <div class="text-center mb-5">
-        <span class="badge bg-success text-black px-3 py-2 mb-3">ABOUT ME</span>
-        <h2 class="display-4 fw-bold">My <span class="text-accent">Journey</span></h2>
-        <p class="muted">A student building a foundation in cybersecurity, one lab at a time.</p>
-      </div>
-      <div class="row align-items-center g-5">
-        <div class="col-lg-5">
-          <div class="card bg-black border border-success shadow-lg">
-            <div class="card-body p-4 text-center">
-              <img src="profile-picture.png" alt="John Mar profile"
-                class="img-fluid rounded-circle border border-4 border-success mb-3" width="190" height="190"
-                style="object-fit:cover;">
-              <h3 class="fw-bold">JOHN MAR</h3>
-              <p class="text-accent mb-3">Aspiring Penetration Tester</p>
-              <hr class="border-success">
-              <div class="text-start">
-                <p><span class="text-accent">Role:</span> <span class="text-light">College Student</span></p>
-                <p><span class="text-accent">Focus:</span> <span class="text-light">Cybersecurity</span></p>
-                <p><span class="text-accent">Environment:</span> <span class="text-light">Kali Linux</span></p>
-                <p class="mb-0"><span class="text-accent">Approach:</span> <span class="text-light">Ethical and
-                    authorized practice</span></p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-7">
-          <h3 class="fw-bold mb-3">Who <span class="text-accent">Am I?</span></h3>
-          <p class="muted fs-5 lh-lg">I'm John Mar, a college student interested in how computer systems and networks
-            work—and how they can be secured. I'm currently building my cybersecurity foundation through study,
-            experimentation, and practical exercises.</p>
-          <p class="muted fs-5 lh-lg">My goal is to grow into a penetration testing role. I understand that responsible
-            testing requires permission, careful methodology, and clear reporting. This portfolio will document my
-            learning progress and verified projects as I develop my skills.</p>
-          <h4 class="text-accent fw-bold mt-4 mb-3">Areas I'm Exploring</h4>
-          <div class="row g-3">
-            <div class="col-sm-6">
-              <div class="border border-success rounded p-3 h-100">
-                <h5 class="text-accent"><i class="bi bi-router me-2"></i>Networking</h5>
-                <p class="muted mb-0">IP addressing, ports, protocols, and network fundamentals.</p>
-              </div>
-            </div>
-            <div class="col-sm-6">
-              <div class="border border-success rounded p-3 h-100">
-                <h5 class="text-accent"><i class="bi bi-terminal me-2"></i>Linux</h5>
-                <p class="muted mb-0">Command-line use, file permissions, and system basics.</p>
-              </div>
-            </div>
-            <div class="col-sm-6">
-              <div class="border border-success rounded p-3 h-100">
-                <h5 class="text-accent"><i class="bi bi-globe2 me-2"></i>Web Security</h5>
-                <p class="muted mb-0">Learning common web vulnerabilities and defensive concepts.</p>
-              </div>
-            </div>
-            <div class="col-sm-6">
-              <div class="border border-success rounded p-3 h-100">
-                <h5 class="text-accent"><i class="bi bi-file-earmark-text me-2"></i>Reporting</h5>
-                <p class="muted mb-0">Practicing clear notes, evidence, and remediation suggestions.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="skills" class="bg-black py-5">
-    <div class="container py-5">
-      <div class="text-center mb-5">
-        <span class="badge bg-success text-black px-3 py-2 mb-3">CURRENT TOOLKIT</span>
-        <h2 class="display-4 fw-bold">Skills I'm <span class="text-accent">Developing</span></h2>
-        <p class="muted">A transparent snapshot of my learning areas—not a claim of professional proficiency.</p>
-      </div>
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-4">
-          <div class="card skill-card h-100">
-            <div class="card-body p-4">
-              <h4 class="text-accent fw-bold"><i class="bi bi-terminal me-2"></i>Linux</h4>
-              <p class="muted">Working with Kali Linux and learning command-line workflows.</p>
-              <div class="d-flex flex-wrap gap-2"><span class="badge tag">Kali Linux</span><span class="badge tag">Bash
-                  basics</span><span class="badge tag">File system</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="card skill-card h-100">
-            <div class="card-body p-4">
-              <h4 class="text-accent fw-bold"><i class="bi bi-diagram-3 me-2"></i>Networking</h4>
-              <p class="muted">Studying how devices communicate and how networks are structured.</p>
-              <div class="d-flex flex-wrap gap-2"><span class="badge tag">TCP/IP</span><span
-                  class="badge tag">DNS</span><span class="badge tag">Ports</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="card skill-card h-100">
-            <div class="card-body p-4">
-              <h4 class="text-accent fw-bold"><i class="bi bi-search me-2"></i>Security Tools</h4>
-              <p class="muted">Learning the purpose and safe use of common assessment tools.</p>
-              <div class="d-flex flex-wrap gap-2"><span class="badge tag">Nmap</span><span class="badge tag">Burp
-                  Suite</span><span class="badge tag">Wireshark</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="card skill-card h-100">
-            <div class="card-body p-4">
-              <h4 class="text-accent fw-bold"><i class="bi bi-globe me-2"></i>Web Technologies</h4>
-              <p class="muted">Understanding the technologies behind websites and web applications.</p>
-              <div class="d-flex flex-wrap gap-2"><span class="badge tag">HTML</span><span
-                  class="badge tag">CSS</span><span class="badge tag">Bootstrap</span><span
-                  class="badge tag">HTTP</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="card skill-card h-100">
-            <div class="card-body p-4">
-              <h4 class="text-accent fw-bold"><i class="bi bi-code-slash me-2"></i>Scripting</h4>
-              <p class="muted">Building basic programming knowledge to automate simple tasks.</p>
-              <div class="d-flex flex-wrap gap-2"><span class="badge tag">Python basics</span><span
-                  class="badge tag">Bash basics</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="card skill-card h-100">
-            <div class="card-body p-4">
-              <h4 class="text-accent fw-bold"><i class="bi bi-shield-lock me-2"></i>Security Concepts</h4>
-              <p class="muted">Exploring vulnerability classes, risk, and responsible disclosure.</p>
-              <div class="d-flex flex-wrap gap-2"><span class="badge tag">OWASP Top 10</span><span
-                  class="badge tag">Recon basics</span><span class="badge tag">Documentation</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p class="small muted text-center mt-4 mb-0">Only list tools and concepts you have actually studied or used.
-        Update this section as your experience grows.</p>
-    </div>
-  </section>
-
-  <section id="projects" class="section-dark py-5">
-    <div class="container py-5">
-      <div class="text-center mb-5">
-        <span class="badge bg-success text-black px-3 py-2 mb-3">PRACTICAL LEARNING</span>
-        <h2 class="display-4 fw-bold">Labs & <span class="text-accent">Projects</span></h2>
-        <p class="muted">Space for documented exercises, authorized labs, and security-related builds.</p>
-      </div>
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-4">
-          <div class="card project-card h-100">
-            <div class="card-body p-4">
-              <div class="d-flex justify-content-between mb-4"><span class="badge bg-success text-black">01</span><i
-                  class="bi bi-terminal text-accent fs-2"></i></div>
-              <h4 class="text-accent fw-bold">Linux Command Notes</h4>
-              <p class="muted">A reference collection of Linux commands, explanations, and examples from my own
-                practice.</p>
-              <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge tag">Linux</span><span
-                  class="badge tag">Kali</span><span class="badge tag">Documentation</span></div><span
-                class="badge bg-warning text-dark">Planned / In Progress</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="card project-card h-100">
-            <div class="card-body p-4">
-              <div class="d-flex justify-content-between mb-4"><span class="badge bg-success text-black">02</span><i
-                  class="bi bi-diagram-3 text-accent fs-2"></i></div>
-              <h4 class="text-accent fw-bold">Networking Fundamentals</h4>
-              <p class="muted">Learning notes and diagrams covering IP addresses, ports, protocols, and basic network
-                discovery in a lab.</p>
-              <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge tag">Networking</span><span
-                  class="badge tag">TCP/IP</span><span class="badge tag">Nmap</span></div><span
-                class="badge bg-warning text-dark">Planned / In Progress</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <div class="card project-card h-100">
-            <div class="card-body p-4">
-              <div class="d-flex justify-content-between mb-4"><span class="badge bg-success text-black">03</span><i
-                  class="bi bi-shield-check text-accent fs-2"></i></div>
-              <h4 class="text-accent fw-bold">Web Security Lab Notes</h4>
-              <p class="muted">A write-up series for beginner web security exercises, including findings and remediation
-                ideas.</p>
-              <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge tag">Web Security</span><span
-                  class="badge tag">OWASP</span><span class="badge tag">Burp Suite</span></div><span
-                class="badge bg-warning text-dark">Planned / In Progress</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="alert alert-dark border border-success mt-4 mb-0"><i
-          class="bi bi-info-circle text-success me-2"></i>Replace these sample entries with real lab write-ups,
-        screenshots, GitHub repositories, and verified results. Never publish sensitive data or test systems without
-        permission.</div>
-    </div>
-  </section>
-
-  <section id="contact" class="bg-black py-5">
-    <div class="container py-5">
-      <div class="text-center mb-5"><span class="badge bg-success text-black px-3 py-2 mb-3">GET IN TOUCH</span>
-        <h2 class="display-4 fw-bold">Contact <span class="text-accent">Me</span></h2>
-        <p class="muted">Open to learning opportunities, internships, and collaboration.</p>
-      </div>
-      <div class="row g-5">
-        <div class="col-lg-5">
-          <h3 class="text-accent fw-bold mb-4">Let's Connect</h3>
-          <p class="muted fs-5">I'm interested in connecting with cybersecurity learners and professionals, and hearing
-            about entry-level opportunities.</p>
-          <div class="card skill-card mt-4">
-            <div class="card-body p-4">
-              <h5 class="text-accent">Email</h5>
-              <p class="mb-3">johnmareofficial@gmail.com</p>
-              <h5 class="text-accent">Location</h5>
-              <p class="mb-3">Philippines</p>
-              <h5 class="text-accent">Current status</h5>
-              <p class="mb-0">Building skills and practical experience</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-7">
-          <div class="card skill-card shadow-lg">
-            <div class="card-body p-4">
-              <h4 class="text-accent fw-bold mb-4">Send Me a Message</h4>
-              <form action="https://formsubmit.co/johnmareofficial@gmail.com" method="POST">
-                <input type="hidden" name="_subject" value="Portfolio contact message">
-                <input type="hidden" name="_captcha" value="true">
-                <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"
-                  style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden">
-                <div class="mb-3"><label for="name" class="form-label">Your Name</label><input type="text" id="name"
-                    name="name" class="form-control bg-black text-white border-success" placeholder="Enter your name"
-                    autocomplete="name" maxlength="100" required></div>
-                <div class="mb-3"><label for="email" class="form-label">Your Email</label><input type="email" id="email"
-                    name="email" class="form-control bg-black text-white border-success" placeholder="Enter your email"
-                    autocomplete="email" maxlength="254" required></div>
-                <div class="mb-3"><label for="message" class="form-label">Message</label><textarea id="message"
-                    name="message" class="form-control bg-black text-white border-success" rows="5"
-                    placeholder="Write your message..." maxlength="5000" required></textarea></div>
-                <button type="submit" class="btn btn-accent btn-lg w-100 fw-bold">Send Message</button>
-              </form>
-              <p class="small muted mt-3 mb-0">The contact form uses FormSubmit and may require email activation before
-                first use.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="section-dark border-top border-success py-4">
-    <div class="container">
-      <div class="row align-items-center text-center text-lg-start g-3">
-        <div class="col-lg-4"><a href="#home" class="text-accent text-decoration-none fw-bold fs-4">JOHN_MAR.</a>
-          <p class="muted small mb-0">Learning cybersecurity. Practicing responsibly.</p>
-        </div>
-        <div class="col-lg-4">
-          <div class="d-flex justify-content-center gap-3 flex-wrap"><a href="#home"
-              class="muted text-decoration-none">Home</a><a href="#about" class="muted text-decoration-none">About</a><a
-              href="#skills" class="muted text-decoration-none">Skills</a><a href="#projects"
-              class="muted text-decoration-none">Projects</a><a href="#contact"
-              class="muted text-decoration-none">Contact</a></div>
-        </div>
-        <div class="col-lg-4 text-lg-end"><a href="https://github.com/YOUR_USERNAME" target="_blank"
-            rel="noopener noreferrer" class="text-white fs-3 me-3" aria-label="GitHub"><i
-              class="bi bi-github"></i></a><a href="https://www.linkedin.com/in/YOUR_USERNAME/" target="_blank"
-            rel="noopener noreferrer" class="text-primary fs-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-        </div>
-      </div>
-      <hr class="border-success my-4">
-      <p class="text-center muted small mb-0">© 2026 JOHN_MAR. All Rights Reserved.</p>
-    </div>
-  </footer>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-    crossorigin="anonymous"></script>
+  <main>
+    <p class="status">TEMPORARILY UNAVAILABLE</p>
+    <h1>SORRY, THIS SITE IS UNDER MAINTENANCE</h1>
+    <p>We’re making some updates. Please check back soon.</p>
+  </main>
 </body>
 
 </html>
